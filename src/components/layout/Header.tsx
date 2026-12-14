@@ -9,7 +9,6 @@ import {
   Heart,
   User,
   PhoneCall,
-  Home as HomeIcon,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 

@@ -198,7 +198,19 @@ export async function getLeads(): Promise<LeadItem[]> {
         },
       });
 
-      return leads.map((l) => ({
+      return leads.map(
+        (l: {
+          id: string;
+          type: string;
+          name: string;
+          email: string;
+          phone: string;
+          message: string | null;
+          status: string;
+          createdAt: Date;
+          propertyId: string | null;
+          property: { title: string } | null;
+        }) => ({
         id: l.id,
         type: l.type as "INQUIRY" | "CALL" | "CONTACT",
         name: l.name,

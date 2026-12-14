@@ -5,10 +5,15 @@
         "app/page": {
           "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%5D&__client_imported__=true!",
           "async": false
+        },
+        "app/properties/[slug]/page": {
+          "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%2C%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%2C%5B%7B%22id%22%3A%2200b09193635567d876d990ef96f26268d35502ea6f%22%2C%22exportedName%22%3A%22getLeads%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2240c79ac5fb0aff9f152276617264155e589727cbed%22%2C%22exportedName%22%3A%22createContactSubmission%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%22609fafbdca903fb5e35b9fd71522fba4b75ae6c834%22%2C%22exportedName%22%3A%22updateLeadStatus%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2270826b1131f89502cc1f878547d6ea6f92f8c2d024%22%2C%22exportedName%22%3A%22createPropertyInquiry%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
         }
       },
       "layer": {
-        "app/page": "action-browser"
+        "app/page": "action-browser",
+        "app/properties/[slug]/page": "action-browser"
       },
       "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\newsletter.ts",
       "exportedName": "getSubscribersCount"
@@ -18,13 +23,122 @@
         "app/page": {
           "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%5D&__client_imported__=true!",
           "async": false
+        },
+        "app/properties/[slug]/page": {
+          "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%2C%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%2C%5B%7B%22id%22%3A%2200b09193635567d876d990ef96f26268d35502ea6f%22%2C%22exportedName%22%3A%22getLeads%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2240c79ac5fb0aff9f152276617264155e589727cbed%22%2C%22exportedName%22%3A%22createContactSubmission%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%22609fafbdca903fb5e35b9fd71522fba4b75ae6c834%22%2C%22exportedName%22%3A%22updateLeadStatus%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2270826b1131f89502cc1f878547d6ea6f92f8c2d024%22%2C%22exportedName%22%3A%22createPropertyInquiry%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
         }
       },
       "layer": {
-        "app/page": "action-browser"
+        "app/page": "action-browser",
+        "app/properties/[slug]/page": "action-browser"
       },
       "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\newsletter.ts",
       "exportedName": "subscribeNewsletter"
+    },
+    "00f04b61fea022f4ff392dfba0af9cf18c8a5f4990": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(rsc)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%2C%5B%7B%22id%22%3A%2200f04b61fea022f4ff392dfba0af9cf18c8a5f4990%22%2C%22exportedName%22%3A%22getAdminProperties%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%22400bd54b024c63785f3ab8626d0ff58b4338eb8718%22%2C%22exportedName%22%3A%22createProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240a6790a28a3ae5c6199933db00810b6f90cd97e57%22%2C%22exportedName%22%3A%22deleteProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240ca0727c0bef3c58870a0c42737812b89ba48fe3c%22%2C%22exportedName%22%3A%22togglePropertyFeatured%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "rsc"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\properties.ts",
+      "exportedName": "getAdminProperties"
+    },
+    "400bd54b024c63785f3ab8626d0ff58b4338eb8718": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(rsc)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%2C%5B%7B%22id%22%3A%2200f04b61fea022f4ff392dfba0af9cf18c8a5f4990%22%2C%22exportedName%22%3A%22getAdminProperties%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%22400bd54b024c63785f3ab8626d0ff58b4338eb8718%22%2C%22exportedName%22%3A%22createProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240a6790a28a3ae5c6199933db00810b6f90cd97e57%22%2C%22exportedName%22%3A%22deleteProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240ca0727c0bef3c58870a0c42737812b89ba48fe3c%22%2C%22exportedName%22%3A%22togglePropertyFeatured%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "rsc"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\properties.ts",
+      "exportedName": "createProperty"
+    },
+    "40a6790a28a3ae5c6199933db00810b6f90cd97e57": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(rsc)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%2C%5B%7B%22id%22%3A%2200f04b61fea022f4ff392dfba0af9cf18c8a5f4990%22%2C%22exportedName%22%3A%22getAdminProperties%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%22400bd54b024c63785f3ab8626d0ff58b4338eb8718%22%2C%22exportedName%22%3A%22createProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240a6790a28a3ae5c6199933db00810b6f90cd97e57%22%2C%22exportedName%22%3A%22deleteProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240ca0727c0bef3c58870a0c42737812b89ba48fe3c%22%2C%22exportedName%22%3A%22togglePropertyFeatured%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "rsc"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\properties.ts",
+      "exportedName": "deleteProperty"
+    },
+    "40ca0727c0bef3c58870a0c42737812b89ba48fe3c": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(rsc)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%2C%5B%7B%22id%22%3A%2200f04b61fea022f4ff392dfba0af9cf18c8a5f4990%22%2C%22exportedName%22%3A%22getAdminProperties%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%22400bd54b024c63785f3ab8626d0ff58b4338eb8718%22%2C%22exportedName%22%3A%22createProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240a6790a28a3ae5c6199933db00810b6f90cd97e57%22%2C%22exportedName%22%3A%22deleteProperty%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%2C%7B%22id%22%3A%2240ca0727c0bef3c58870a0c42737812b89ba48fe3c%22%2C%22exportedName%22%3A%22togglePropertyFeatured%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cproperties.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "rsc"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\properties.ts",
+      "exportedName": "togglePropertyFeatured"
+    },
+    "00b09193635567d876d990ef96f26268d35502ea6f": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%2C%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%2C%5B%7B%22id%22%3A%2200b09193635567d876d990ef96f26268d35502ea6f%22%2C%22exportedName%22%3A%22getLeads%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2240c79ac5fb0aff9f152276617264155e589727cbed%22%2C%22exportedName%22%3A%22createContactSubmission%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%22609fafbdca903fb5e35b9fd71522fba4b75ae6c834%22%2C%22exportedName%22%3A%22updateLeadStatus%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2270826b1131f89502cc1f878547d6ea6f92f8c2d024%22%2C%22exportedName%22%3A%22createPropertyInquiry%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "action-browser"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\leads.ts",
+      "exportedName": "getLeads"
+    },
+    "40c79ac5fb0aff9f152276617264155e589727cbed": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%2C%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%2C%5B%7B%22id%22%3A%2200b09193635567d876d990ef96f26268d35502ea6f%22%2C%22exportedName%22%3A%22getLeads%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2240c79ac5fb0aff9f152276617264155e589727cbed%22%2C%22exportedName%22%3A%22createContactSubmission%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%22609fafbdca903fb5e35b9fd71522fba4b75ae6c834%22%2C%22exportedName%22%3A%22updateLeadStatus%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2270826b1131f89502cc1f878547d6ea6f92f8c2d024%22%2C%22exportedName%22%3A%22createPropertyInquiry%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "action-browser"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\leads.ts",
+      "exportedName": "createContactSubmission"
+    },
+    "609fafbdca903fb5e35b9fd71522fba4b75ae6c834": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%2C%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%2C%5B%7B%22id%22%3A%2200b09193635567d876d990ef96f26268d35502ea6f%22%2C%22exportedName%22%3A%22getLeads%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2240c79ac5fb0aff9f152276617264155e589727cbed%22%2C%22exportedName%22%3A%22createContactSubmission%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%22609fafbdca903fb5e35b9fd71522fba4b75ae6c834%22%2C%22exportedName%22%3A%22updateLeadStatus%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2270826b1131f89502cc1f878547d6ea6f92f8c2d024%22%2C%22exportedName%22%3A%22createPropertyInquiry%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "action-browser"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\leads.ts",
+      "exportedName": "updateLeadStatus"
+    },
+    "70826b1131f89502cc1f878547d6ea6f92f8c2d024": {
+      "workers": {
+        "app/properties/[slug]/page": {
+          "moduleId": "(action-browser)/../node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%2C%5B%7B%22id%22%3A%2200009de03d8018b935794376d36ca0bbef00316771%22%2C%22exportedName%22%3A%22getSubscribersCount%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%2C%7B%22id%22%3A%224004f19810b966bcb03ab8f46db250332d51672a4e%22%2C%22exportedName%22%3A%22subscribeNewsletter%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cnewsletter.ts%22%7D%5D%5D%2C%5B%22D%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%2C%5B%7B%22id%22%3A%2200b09193635567d876d990ef96f26268d35502ea6f%22%2C%22exportedName%22%3A%22getLeads%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2240c79ac5fb0aff9f152276617264155e589727cbed%22%2C%22exportedName%22%3A%22createContactSubmission%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%22609fafbdca903fb5e35b9fd71522fba4b75ae6c834%22%2C%22exportedName%22%3A%22updateLeadStatus%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%2C%7B%22id%22%3A%2270826b1131f89502cc1f878547d6ea6f92f8c2d024%22%2C%22exportedName%22%3A%22createPropertyInquiry%22%2C%22filename%22%3A%22..%2FD%3A%5C%5CkleniqGigs%5C%5Crealestate%5C%5Cfrontend%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Cleads.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/properties/[slug]/page": "action-browser"
+      },
+      "filename": "../D:\\kleniqGigs\\realestate\\frontend\\src\\lib\\actions\\leads.ts",
+      "exportedName": "createPropertyInquiry"
     }
   },
   "edge": {},

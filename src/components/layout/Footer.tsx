@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import {
-  Home as HomeIcon,
   Mail,
   ArrowRight,
   CheckCircle2,
