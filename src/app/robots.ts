@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin/", "/api/"],
       },
     ],
-    sitemap: "https://rossyrealestate.com/sitemap.xml",
+    sitemap: "https://serenehomes.com/sitemap.xml",
   };
 }

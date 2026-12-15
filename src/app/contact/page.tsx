@@ -13,7 +13,7 @@ import {
 import { ContactForm } from "@/components/forms/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Schedule a Call | RossyRealestate.com",
+  title: "Contact & Schedule a Call | Serene Homes",
   description:
     "Direct contact with our managing directors and private advisory desks in Accra, Kumasi, and Takoradi.",
 };
@@ -96,8 +96,8 @@ export default function ContactPage() {
                   <Mail className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-white block">Confidential Inquiries</span>
-                    <a href="mailto:advisory@rossyrealestate.com" className="hover:text-accent transition">
-                      advisory@rossyrealestate.com
+                    <a href="mailto:advisory@serenehomes.com" className="hover:text-accent transition">
+                      advisory@serenehomes.com
                     </a>
                   </div>
                 </div>

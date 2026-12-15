@@ -6,7 +6,7 @@ import { Sparkles, ChevronRight, Phone, Mail, ArrowUpRight, Award } from "lucide
 import { mockAgents, mockProperties } from "@/lib/mock-data";
 
 export const metadata: Metadata = {
-  title: "Private Advisors & Luxury Real Estate Agents | RossyRealestate.com",
+  title: "Private Advisors & Luxury Real Estate Agents | Serene Homes",
   description:
     "Connect with our discreet, top-tier property specialists and architectural advisors worldwide.",
 };

@@ -14,7 +14,7 @@ import {
 import { mockAgents } from "@/lib/mock-data";
 
 export const metadata: Metadata = {
-  title: "About Us | Luxury Homes. Better Lives. | RossyRealestate.com",
+  title: "About Us | Luxury Homes. Better Lives. | Serene Homes",
   description:
     "Learn about our heritage, fiduciary principles, and global network dedicated to curating the world's most distinctive architectural properties.",
 };
@@ -70,7 +70,7 @@ export default function AboutPage() {
               Curating Extraordinary Properties for Better Lives
             </h1>
             <p className="mt-6 text-base sm:text-lg text-brand-text-muted font-light leading-relaxed">
-              Founded on the belief that a home is the cornerstone of generational legacy, RossyRealestate.com connects discerning buyers, developers, and investors with the planet&apos;s most distinctive architectural sanctuaries.
+              Founded on the belief that a home is the cornerstone of generational legacy, Serene Homes connects discerning buyers, developers, and investors with the planet&apos;s most distinctive architectural sanctuaries.
             </p>
             <div className="mt-8 flex items-center gap-4">
               <Link

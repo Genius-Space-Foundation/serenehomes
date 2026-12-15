@@ -70,7 +70,7 @@ export function CtaBannerSection() {
                   </a>
 
                   <a
-                    href="mailto:advisory@rossyrealestate.com"
+                    href="mailto:advisory@serenehomes.com"
                     className="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition border border-white/5"
                   >
                     <div className="w-9 h-9 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0">
@@ -78,7 +78,7 @@ export function CtaBannerSection() {
                     </div>
                     <div className="truncate">
                       <span className="text-[10px] uppercase font-bold text-accent block">Confidential Email</span>
-                      <span className="font-semibold text-white truncate block">advisory@rossyrealestate.com</span>
+                      <span className="font-semibold text-white truncate block">advisory@serenehomes.com</span>
                     </div>
                   </a>
 

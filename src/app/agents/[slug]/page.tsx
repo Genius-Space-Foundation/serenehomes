@@ -25,11 +25,11 @@ export async function generateMetadata(props: AgentProfilePageProps): Promise<Me
   const agent = mockAgents.find((a) => a.slug === slug);
 
   if (!agent) {
-    return { title: "Agent Not Found | RossyRealestate.com" };
+    return { title: "Agent Not Found | Serene Homes" };
   }
 
   return {
-    title: `${agent.name} - ${agent.role} | RossyRealestate.com`,
+    title: `${agent.name} - ${agent.role} | Serene Homes`,
     description: agent.bio,
   };
 }

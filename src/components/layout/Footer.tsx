@@ -230,7 +230,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
-          <p>© {new Date().getFullYear()} RossyRealestate.com. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Serene Homes. All rights reserved.</p>
           <p className="flex items-center gap-1">
             Engineered with distinction for luxury living.
           </p>

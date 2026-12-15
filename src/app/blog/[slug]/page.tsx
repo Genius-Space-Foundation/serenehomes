@@ -17,11 +17,11 @@ export async function generateMetadata(props: BlogPostPageProps): Promise<Metada
   const post = mockPosts.find((p) => p.slug === slug);
 
   if (!post) {
-    return { title: "Article Not Found | RossyRealestate.com" };
+    return { title: "Article Not Found | Serene Homes" };
   }
 
   return {
-    title: `${post.title} | RossyRealestate.com Insights`,
+    title: `${post.title} | Serene Homes Insights`,
     description: post.excerpt,
     openGraph: {
       title: post.title,
@@ -89,7 +89,7 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
               </div>
               <div>
                 <span className="text-xs font-bold text-primary block">
-                  RossyRealestate.com Global Research Desk
+                  Serene Homes Global Research Desk
                 </span>
                 <span className="text-[11px] text-brand-text-muted">
                   Senior Strategic Intelligence Group
