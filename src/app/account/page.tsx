@@ -12,9 +12,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Client Portal & Account Preferences | RossyRealestate.com",
+  title: "Client Portal & Account Preferences | Serene Homes",
   description:
-    "Manage your private account settings, saved consultations, and showing requests on RossyRealestate.com.",
+    "Manage your private account settings, saved consultations, and showing requests on Serene Homes.",
 };
 
 export default function AccountPage() {

@@ -6,7 +6,7 @@ import { WishlistClient } from "@/components/property/WishlistClient";
 import { mockProperties } from "@/lib/mock-data";
 
 export const metadata: Metadata = {
-  title: "My Saved Properties & Wishlist | RossyRealestate.com",
+  title: "My Saved Properties & Wishlist | Serene Homes",
   description:
     "Review your curated portfolio of saved luxury estates, penthouses, and architectural listings.",
 };

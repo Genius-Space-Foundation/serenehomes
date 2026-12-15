@@ -78,7 +78,7 @@ Details: ${description}`;
           Property Listing Dossier Received
         </h3>
         <p className="mt-3 text-sm text-white/70 max-w-lg mx-auto leading-relaxed">
-          Thank you, <span className="text-accent font-semibold">{fullName}</span>. A senior acquisitions director from RossyRealestate will conduct an initial appraisal and contact you within 24 hours to schedule an on-site confidential evaluation.
+          Thank you, <span className="text-accent font-semibold">{fullName}</span>. A senior acquisitions director from Serene Homes will conduct an initial appraisal and contact you within 24 hours to schedule an on-site confidential evaluation.
         </p>
         <button
           type="button"
@@ -107,7 +107,7 @@ Details: ${description}`;
           <span>Fiduciary Representation</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-extrabold text-primary tracking-tight">
-          List Your Property with RossyRealestate
+          List Your Property with Serene Homes
         </h2>
         <p className="mt-2 text-xs sm:text-sm text-brand-text-muted leading-relaxed">
           Connect with high-net-worth buyers, diplomatic missions, and institutional funds. All submissions are privately appraised prior to bespoke syndication.

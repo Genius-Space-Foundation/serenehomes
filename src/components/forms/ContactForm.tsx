@@ -84,7 +84,7 @@ export function ContactForm() {
           Advisory Request Received
         </h3>
         <p className="mt-3 text-sm text-white/70 max-w-md mx-auto leading-relaxed">
-          Thank you for reaching out to RossyRealestate.com. A senior managing director will review your details and connect with you within two business hours.
+          Thank you for reaching out to Serene Homes. A senior managing director will review your details and connect with you within two business hours.
         </p>
         <button
           type="button"

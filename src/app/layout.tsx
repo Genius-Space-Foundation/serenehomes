@@ -12,15 +12,15 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "RossyRealestate.com | Luxury Homes. Better Lives.",
+  title: "Serene Homes | Luxury Homes. Better Lives.",
   description:
     "Find your dream luxury property worldwide. Handpicked villas, penthouses, and private architectural estates.",
-  metadataBase: new URL("https://rossyrealestate.com"),
+  metadataBase: new URL("https://serenehomes.com"),
   openGraph: {
-    title: "RossyRealestate.com | Luxury Homes. Better Lives.",
+    title: "Serene Homes | Luxury Homes. Better Lives.",
     description:
       "Find your dream luxury property worldwide. Handpicked villas, penthouses, and private architectural estates.",
-    siteName: "RossyRealestate.com",
+    siteName: "Serene Homes",
     locale: "en_US",
     type: "website",
   },
@@ -34,9 +34,9 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    name: "RossyRealestate.com",
-    url: "https://rossyrealestate.com",
-    logo: "https://rossyrealestate.com/images/logo.png",
+    name: "Serene Homes",
+    url: "https://serenehomes.com",
+    logo: "https://serenehomes.com/images/logo.png",
     description: "Ultra-prime luxury real estate brokerage, architectural acquisitions, and asset management in Ghana.",
     telephone: "+233 30 274 7325",
     address: {

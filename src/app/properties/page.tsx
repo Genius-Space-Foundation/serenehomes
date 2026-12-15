@@ -7,7 +7,7 @@ import { PropertyFilters } from "@/components/property/PropertyFilters";
 import { getAdminProperties } from "@/lib/actions/properties";
 
 export const metadata: Metadata = {
-  title: "Luxury Properties For Sale & Rent | RossyRealestate.com",
+  title: "Luxury Properties For Sale & Rent | Serene Homes",
   description:
     "Browse our handpicked portfolio of luxury villas, penthouses, architectural residences, and prime commercial estates worldwide.",
 };

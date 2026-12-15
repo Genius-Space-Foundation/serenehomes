@@ -3,7 +3,7 @@ import { getAdminProperties } from "@/lib/actions/properties";
 import { mockPosts, mockAgents } from "@/lib/mock-data";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://rossyrealestate.com";
+  const baseUrl = "https://serenehomes.com";
 
   // Static marketing and functional routes
   const staticRoutes: MetadataRoute.Sitemap = [

@@ -14,11 +14,11 @@ import {
 import { SellPropertyForm } from "@/components/forms/SellPropertyForm";
 
 export const metadata: Metadata = {
-  title: "Sell or List Your Luxury Property | RossyRealestate.com",
+  title: "Sell or List Your Luxury Property | Serene Homes",
   description:
     "Confidential valuation, bespoke marketing, and global representation for prime residential estates, penthouses, and commercial holdings in Ghana.",
   openGraph: {
-    title: "Sell or List Your Luxury Property | RossyRealestate.com",
+    title: "Sell or List Your Luxury Property | Serene Homes",
     description:
       "Exclusive representation for high-value properties across Accra, Kumasi, and Takoradi. Connect with vetted global buyers.",
   },
@@ -111,10 +111,10 @@ export default function SellPage() {
                 Advisory Standards
               </span>
               <h3 className="text-xl font-bold text-white mb-4">
-                The Rossy Standard
+                The Serene Homes Standard
               </h3>
               <p className="text-xs text-white/80 leading-relaxed mb-6">
-                Every property represented by RossyRealestate undergoes rigorous architectural curation and document verification, establishing unrivaled buyer confidence from day one.
+                Every property represented by Serene Homes undergoes rigorous architectural curation and document verification, establishing unrivaled buyer confidence from day one.
               </p>
 
               <div className="space-y-4 border-t border-primary-dark pt-6 text-xs text-white/80">

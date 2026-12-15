@@ -37,12 +37,12 @@ export async function generateMetadata(props: PropertyDetailPageProps): Promise<
 
   if (!property) {
     return {
-      title: "Property Not Found | RossyRealestate.com",
+      title: "Property Not Found | Serene Homes",
     };
   }
 
   return {
-    title: `${property.title} | ${property.city} | RossyRealestate.com`,
+    title: `${property.title} | ${property.city} | Serene Homes`,
     description: property.description,
     openGraph: {
       title: `${property.title} - ${formatPrice(property.price)}`,
@@ -108,7 +108,7 @@ export default async function PropertyDetailPage(props: PropertyDetailPageProps)
       price: property.price,
       priceCurrency: property.currency || "USD",
       availability: "https://schema.org/InStock",
-      url: `https://rossyrealestate.com/properties/${property.slug}`,
+      url: `https://serenehomes.com/properties/${property.slug}`,
     },
   };
 

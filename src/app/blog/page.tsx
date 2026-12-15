@@ -6,7 +6,7 @@ import { Sparkles, ChevronRight, Calendar, Clock, ArrowRight, BookOpen } from "l
 import { mockPosts } from "@/lib/mock-data";
 
 export const metadata: Metadata = {
-  title: "Real Estate Market Insights & Architectural Trends | RossyRealestate.com",
+  title: "Real Estate Market Insights & Architectural Trends | Serene Homes",
   description:
     "Expert perspectives on prime global luxury residential markets, capital allocation, and modern architectural innovations.",
 };

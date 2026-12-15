@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Bespoke Real Estate Services | RossyRealestate.com",
+  title: "Bespoke Real Estate Services | Serene Homes",
   description:
     "Comprehensive real estate solutions: prime acquisitions, high-impact asset dispositions, luxury leasing, and full-spectrum property management.",
 };
