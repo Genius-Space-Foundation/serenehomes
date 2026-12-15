@@ -42,7 +42,7 @@ export function Header({ onScheduleCallClick }: HeaderProps) {
             </div>*/}
             <div className="flex flex-col">
               <span className="text-xl font-bold tracking-tight text-white flex items-center">
-                SereneHomes
+                Serene Homes
               </span>
               <span className="text-[10px] tracking-widest uppercase text-accent font-semibold">
                 Luxury Homes

@@ -97,7 +97,7 @@ export function Footer() {
                 <HomeIcon className="w-5 h-5" />
               </div>*/}
               <span className="text-xl font-bold tracking-tight text-white">
-                SereneHomes
+                Serene Homes
               </span>
             </Link>
             <p className="text-white/70 text-sm leading-relaxed max-w-sm">

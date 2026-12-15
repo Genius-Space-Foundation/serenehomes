@@ -1,6 +1,5 @@
 "use server";
 
-import prisma from "@/lib/db";
 import { inquirySchema, type InquiryFormData } from "@/lib/validations/inquiry";
 import { contactSchema, type ContactFormData } from "@/lib/validations/contact";
 import { revalidatePath } from "next/cache";
@@ -72,33 +71,6 @@ export async function createPropertyInquiry(
 
   const { name, email, phone, message } = result.data;
 
-  try {
-    if (process.env.DATABASE_URL) {
-      const lead = await prisma.lead.create({
-        data: {
-          type: "INQUIRY",
-          name,
-          email,
-          phone,
-          message,
-          propertyId: propertyId || null,
-          status: "NEW",
-        },
-      });
-
-      revalidatePath("/admin");
-      revalidatePath("/admin/leads");
-      return {
-        success: true,
-        message: "Your inquiry has been received. A senior advisor will contact you within 24 hours.",
-        leadId: lead.id,
-      };
-    }
-  } catch (error) {
-    console.warn("Database unavailable for lead creation, saving in mock store:", error);
-  }
-
-  // Fallback
   const newLead: LeadItem = {
     id: `lead-${Date.now()}`,
     type: "INQUIRY",
@@ -139,31 +111,6 @@ export async function createContactSubmission(
   const leadType = intent === "call" ? "CALL" : "CONTACT";
   const compiledMessage = `[Intent: ${intent?.toUpperCase() || "GENERAL"}] ${subject ? `Subject: ${subject} | ` : ""}${message}`;
 
-  try {
-    if (process.env.DATABASE_URL) {
-      const lead = await prisma.lead.create({
-        data: {
-          type: leadType,
-          name,
-          email,
-          phone,
-          message: compiledMessage,
-          status: "NEW",
-        },
-      });
-
-      revalidatePath("/admin");
-      revalidatePath("/admin/leads");
-      return {
-        success: true,
-        message: "Your message has been received. An executive partner will be in touch promptly.",
-        leadId: lead.id,
-      };
-    }
-  } catch (error) {
-    console.warn("Database unavailable for contact lead creation, saving in mock store:", error);
-  }
-
   const newLead: LeadItem = {
     id: `lead-${Date.now()}`,
     type: leadType,
@@ -187,46 +134,6 @@ export async function createContactSubmission(
 }
 
 export async function getLeads(): Promise<LeadItem[]> {
-  try {
-    if (process.env.DATABASE_URL) {
-      const leads = await prisma.lead.findMany({
-        orderBy: { createdAt: "desc" },
-        include: {
-          property: {
-            select: { title: true },
-          },
-        },
-      });
-
-      return leads.map(
-        (l: {
-          id: string;
-          type: string;
-          name: string;
-          email: string;
-          phone: string;
-          message: string | null;
-          status: string;
-          createdAt: Date;
-          propertyId: string | null;
-          property: { title: string } | null;
-        }) => ({
-        id: l.id,
-        type: l.type as "INQUIRY" | "CALL" | "CONTACT",
-        name: l.name,
-        email: l.email,
-        phone: l.phone,
-        message: l.message,
-        status: l.status as "NEW" | "CONTACTED" | "CLOSED",
-        createdAt: l.createdAt.toISOString(),
-        propertyId: l.propertyId,
-        propertyTitle: l.property?.title,
-      }));
-    }
-  } catch (error) {
-    console.warn("Database unavailable for retrieving leads, using mock leads:", error);
-  }
-
   return mockLeads;
 }
 
@@ -234,20 +141,6 @@ export async function updateLeadStatus(
   leadId: string,
   status: "NEW" | "CONTACTED" | "CLOSED"
 ): Promise<{ success: boolean; message: string }> {
-  try {
-    if (process.env.DATABASE_URL) {
-      await prisma.lead.update({
-        where: { id: leadId },
-        data: { status },
-      });
-      revalidatePath("/admin");
-      revalidatePath("/admin/leads");
-      return { success: true, message: `Lead updated to ${status}` };
-    }
-  } catch (error) {
-    console.warn("Database unavailable, updating in mock leads store:", error);
-  }
-
   mockLeads = mockLeads.map((l) => (l.id === leadId ? { ...l, status } : l));
   revalidatePath("/admin");
   revalidatePath("/admin/leads");

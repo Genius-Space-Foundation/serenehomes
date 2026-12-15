@@ -1,4 +1,18 @@
 {
+  "/_not-found/page": "app/_not-found/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/agents/[slug]/page": "app/agents/[slug]/page.js",
   "/page": "app/page.js",
-  "/properties/[slug]/page": "app/properties/[slug]/page.js"
+  "/properties/[slug]/page": "app/properties/[slug]/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/agents/page": "app/agents/page.js",
+  "/account/page": "app/account/page.js",
+  "/about/page": "app/about/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/services/page": "app/services/page.js",
+  "/sell/page": "app/sell/page.js",
+  "/properties/page": "app/properties/page.js",
+  "/wishlist/page": "app/wishlist/page.js"
 }
